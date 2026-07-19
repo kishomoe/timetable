@@ -1,6 +1,6 @@
 # 课程表日历订阅
 
-南京晓庄学院 2026–2027 学年第一学期课程表，提供可由 iPhone、iPad、macOS 及其他支持 iCalendar 的应用订阅的日历文件。
+2026–2027 学年第一学期课程表，提供可由 iPhone、iPad、macOS 及其他支持 iCalendar 的应用订阅的日历文件。
 
 ## 订阅地址
 
@@ -37,4 +37,4 @@ webcal://raw.githubusercontent.com/kishomoe/timetable/main/course-calendar.ics
 
 订阅日历后，当仓库中的 `course-calendar.ics` 更新时，日历应用会在后续刷新时获取新内容。具体刷新时间由设备和日历应用决定，并不一定立即生效。
 
-> 本日历仅用于课程安排参考。如课程临时调整，请以学校或任课教师的最新通知为准。
+> 本日历仅用于课程安排参考。如课程临时调整，请以最新通知为准。
