@@ -22,7 +22,7 @@ webcal://raw.githubusercontent.com/kishomoe/timetable/main/course-calendar.ics
 | --- | --- |
 | 一、二节 | 08:00–09:35 |
 | 三、四节 | 09:55–11:30 |
-| 五、六节 | 13:00–15:05 |
+| 五、六节 | 13:30–15:05 |
 | 七、八节 | 15:25–17:00 |
 
 ## 日历内容
